@@ -1,0 +1,3 @@
+Anyone can add passkeys on their account page, name them and delete them, and the sign-in page then offers "Sign in with a passkey". There is nothing to configure. Passkeys belong to the host name of `APP_URL` (or of the address people use, without it), so changing that host name stops existing passkeys from working, and people sign in another way and add new ones. Browsers only allow passkeys on HTTPS, or on `localhost` while trying smelp out.
+
+A passkey is something you have, unlocked with a PIN or biometrics, so it counts as both factors: signing in with one doesn't ask for a two-factor code. Passwords, single sign-on and two-factor keep working alongside it.
